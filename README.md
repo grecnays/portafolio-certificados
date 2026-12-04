@@ -18,7 +18,7 @@ Estudiante de 7.º ciclo de **Ingeniería Mecánica** en la Universidad Nacional
 | :--- | :--- | :--- | :--- |
 | **Power BI** | INFOUNI – Universidad Nacional de Ingeniería | Básico concluido / Intermedio en curso | [Ver documento](./powerbi-basico.pdf) |
 | **Autodesk Inventor** | INFOUNI – Universidad Nacional de Ingeniería | Básico e Intermedio | [Ver documento](./inventor.pdf) |
-| **Ofimática (Microsoft Office)** | Cámara de Comercio Exterior (CCE) | Avanzado | [Ver documento](./ofimatica-cce.pdf) |
+| **Ofimática (Microsoft Office)** | Cámara de Comercio Exterior (CCE) | Avanzado | [Ver documento](especialista-ofimatica-cce.pdf) |
 | **Inglés** | Instituto Británico | Avanzado 1 (en curso) | [Ver documento](./ingles.pdf) |
 
 ---
